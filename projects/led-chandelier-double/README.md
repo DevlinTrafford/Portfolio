@@ -1,7 +1,6 @@
 # Double-Tier LED Chandelier
 
-A custom double-tier LED chandelier commissioned as a **permanent centrepiece** for the club "Baby"
-(Sea Point). The fixture uses **WS2812** addressable strips arranged across two tiers, driven through
+A custom double-tier LED chandelier commissioned as a **permanent centrepiece** for for the club "Baby" (Sea Point, Cape Town). The fixture uses **WS2812** addressable strips arranged across two tiers, driven through
 a **DMX-to-SPI decoder** allowing for straightforward integration into a venue's DMX lighting system. It was fully
 modelled in **Onshape** and fabricated from CNC-milled wood and laser-cut perspex. Scope spanned the
 design, budgeting, manufacturer coordination, task design and management of a small build/finishing team.
