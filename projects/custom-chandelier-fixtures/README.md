@@ -1,7 +1,7 @@
 # Custom Chandelier Fixtures (Rugged Modular Series)
 
 A production run of **ten** rugged, modular single-tier chandelier fixtures, commissioned by
-"We Love Summer" for their Cabo venue. The series was engineered for **repeated transport and
+"We Love Summer" for their Cabo Beach (V&A Waterfront, Cape Town) venue. The series was engineered for **repeated transport and
 reinstallation**: layered plywood, bending plywood, and perspex assembled with countersunk bolts,
 lit by **WS2812** addressable strips through a **DMX-to-SPI decoder**. Delivered as sole designer,
 managing budget and suppliers and leading a five-person fabrication team to build all ten units on a
