@@ -36,7 +36,7 @@ deliverables that sit outside the scope of a README.
 | | [Flat-Face Algae Sensor](projects/flat-face-algae-sensor/) | DSP | MATLab · Simulink · TI Delfino F28379D · Digitally implemented coherence detection · OPT101 |
 | |[Crypto Market Data Telegram Bot](projects/crypto-telegram-bot/) | Software Engineering | Python · AsyncIO · SQLite · CoinGecko API · DexScreener API · GeckoTerminal API · Matplotlib · Pandas |
 | | [Autonomous Bird Monitoring System](projects/bird-monitoring-system/) | Embedded Systems | Arduino · ESP32 · HX711 load cell · Data logging |
-||  [Automated Custom Truck](projects/afrikaburn-tulpa-faces/) | Automation/Design-for-manufacture | Python · Art-Net · SPI decoders · Resolume|
+||  [Automated Custom Truck](projects/automated-custom-truck/) | Automation/Design-for-manufacture | Python · Art-Net · SPI decoders · Resolume|
 || [Custom LED Lightboxes](projects/custom-lightboxes/) | Addressable lighting | Arduino · WS2811 · FastLED |
 || [Custom DMX Stage Controller](projects/custom-stage-controller/) | Show control | C++/Arduino · MAX485 · DMX512 |
 || [Custom DMX AC Dimmer Pack](projects/dmx-ac-dimmer-pack/) | Mains power electronics | C++/Arduino · TRIAC phase control · DMX512 |
