@@ -24,7 +24,7 @@ I set a few core constraints for myself to make this a solid learning experience
 # System Architecture
 I tried to keep the codebase modular so it wouldn't turn into spaghetti code as I added features. It's broken down into three main pieces:
 
-1. **The Interface (`bot.py`):** This is the main entry point. It listens for Telegram commands and routes them to the right handler functions (like `/price` or `/chart`). Think of it as the traffic cop.
+1. **The Interface (`bot.py`):** This is the main entry point. It listens for Telegram commands and routes them to the right handler functions (like `/price` or `/chart`).
 2. **The Engine (`market_data.py`):** This is where the heavy lifting happens. It manages the network calls, translating token addresses into the pool parameters needed for historical data. It also takes that raw data, formats the timestamps, and plots it into a `.png` file with a unique ID.
 3. **The Memory (`database.py`):** This handles the local SQLite database. It manages the raw SQL queries to create the schemas (`users` and `watchlists`) and runs the CRUD operations so users don't lose their saved tokens.
 
@@ -58,8 +58,32 @@ If you want to poke around the code, here is how I organized the project folder:
 
 ## Installation
 
+## Installation
+
+
+### Windows
 ```bash
-cd path/to/solana-telegram-bot
+git clone https://github.com/DevlinTrafford/Portfolio.git
+cd Portfolio/projects/crypto-telegram-bot
 python -m venv venv
 .\venv\Scripts\activate
 pip install -r requirements.txt
+```
+### macOS
+```bash
+git clone https://github.com/DevlinTrafford/Portfolio.git
+cd Portfolio/projects/crypto-telegram-bot
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+### Linux
+```bash
+git clone https://github.com/DevlinTrafford/Portfolio.git
+cd Portfolio/projects/crypto-telegram-bot
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
